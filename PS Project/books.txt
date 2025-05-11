@@ -1,0 +1,5 @@
+1984 | George Orwell | 1949 | Novel | ISBN: 9780451524935
+A Brief History of Time | Stephen Hawking | 1988 | Science | ISBN: 9780553380163
+Harry Potter and the Philosopher's Stone | J.K. Rowling | 1997 | Fantasy | ISBN: 9780747532699
+Sapiens | Yuval Noah Harari | 2011 | History | ISBN: 9780062316097
+The Hobbit | J.R.R. Tolkien | 1937 | Fantasy | ISBN: 9780547928227
